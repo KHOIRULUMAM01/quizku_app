@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670563047642",
+    "project_id": "quizku-a6871",
+    "storage_bucket": "quizku-a6871.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670563047642:android:7a7c2ad3d44845b1d82de3",
+        "android_client_info": {
+          "package_name": "com.example.quizku_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8pERw62izPi5MPCX1BDRhzh5XF5-Cq64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
